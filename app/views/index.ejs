@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>MEAN Stack</title>
+    </head>
+    <body>
+        <h1><%= name %></h1>
+        <img src="img/mean.png" alt="Logo">
+        <h1><%= headerTitle %></h1>
+        <ul>
+            <% definitions.forEach(function(item) { %>
+                <li><strong><%= item.term %>:</strong> <%= item.definition %></li>
+            <% }); %>
+        </ul>
+    </body>
+</html>
